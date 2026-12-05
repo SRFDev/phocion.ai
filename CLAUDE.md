@@ -26,8 +26,10 @@ A **minimal credibility page**, not a product/funnel site. It needs to exist and
 
 - **Palette, "Trusted Guardian":** Primary deep midnight blue/slate (~`#040F49`), secondary muted light blue/silver, accent electric cyan (`#00E8FF`) for interactive/active states.
 - **Typography:** Space Grotesk (headlines/wordmark), Inter (body text), a monospace face (IBM Plex Mono or JetBrains Mono) for real numbers/metrics only.
-- **Wordmark "CIO" highlight:** "PHOCION" contains "CIO" as a literal substring -- set "PHOCION" as real live text in Space Grotesk, with the letters "C", "I", "O" in the cyan accent color and the rest ("PHO", "N") in light silver, via a `<span>` or equivalent. **Implement as real styled HTML text, not a baked-in image** -- keeps it selectable, accessible, and SEO-indexable.
-- **Logo/icon:** Φ-based mark (Greek letter Phi, the literal first letter of Phocion's namesake Φωκίων) -- placeholder raster asset lives at `public/phocion_logo_440x440.png` in this repo. Header/hero uses the two-bar version as-is; the favicon uses a simplified single-bar variant (`public/favicon.svg`) for legibility at small sizes. This is a placeholder, not final/vectorized -- don't over-invest polishing around it. **If a required asset is missing, ask -- don't fabricate a substitute in its place.**
+- **Header logo (updated 2026-12-04):** the header uses `public/Phocion-Logo-Reversed.png`, a single combined image of the Φ-based mark (Greek letter Phi, the literal first letter of Phocion's namesake Φωκίων) plus the "PHOCION" wordmark, for dark backgrounds. Give it `alt="Phocion"`. This replaced the earlier separate icon plus live-text wordmark with "CIO" in cyan; the CIO highlight has been dropped everywhere, so don't reintroduce it.
+- **Footer wordmark:** plain live text "PHOCION" in Space Grotesk, a single color with no CIO highlight.
+- **Favicon:** a simplified single-bar Φ variant (`public/favicon.svg`) for legibility at small sizes. **If a required asset is missing, ask -- don't fabricate a substitute in its place.**
+- **Company name:** the maker of Phocion is **Phocion Labs, Inc.** (not SRF Development). Footer copyright reads "© 2026 Phocion Labs, Inc." with no link and no "maker of Phocion" suffix.
 
 ## Priority
 

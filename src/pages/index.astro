@@ -26,8 +26,7 @@ const description =
     <header class="site-header">
       <div class="wrap header-inner">
         <a href="/" class="wordmark" aria-label="Phocion home">
-          <img class="mark" src="/phocion_logo_440x440.png" width="40" height="40" alt="" />
-          <span class="wordmark-text">PHO<span class="cio">CIO</span>N</span>
+          <img class="logo" src="/Phocion-Logo-Reversed.png" width="231" height="44" alt="Phocion" />
         </a>
       </div>
     </header>
@@ -119,7 +118,7 @@ const description =
     <footer class="site-footer">
       <div class="wrap footer-row">
         <div class="footer-item">
-          <span class="wordmark-text small">PHO<span class="cio">CIO</span>N</span>
+          <span class="wordmark-text small">PHOCION</span>
         </div>
         <span class="footer-divider" aria-hidden="true"></span>
         <div class="footer-item footer-contact">
@@ -128,7 +127,7 @@ const description =
         </div>
         <span class="footer-divider" aria-hidden="true"></span>
         <div class="footer-item">
-          <span class="copyright">&copy; 2026 <a class="copyright-link" href="https://srf.dev">SRF Development, Inc.</a>, maker of Phocion.</span>
+          <span class="copyright">&copy; 2026 Phocion Labs, Inc.</span>
         </div>
       </div>
     </footer>
@@ -224,6 +223,12 @@ const description =
         text-decoration: none;
       }
 
+      .logo {
+        display: block;
+        height: 44px;
+        width: auto;
+      }
+
       .wordmark-text {
         font-family: var(--font-head);
         font-weight: 600;
@@ -234,10 +239,6 @@ const description =
 
       .wordmark-text.small {
         font-size: 1.2rem;
-      }
-
-      .cio {
-        color: var(--color-accent);
       }
 
       .eyebrow {
@@ -440,17 +441,6 @@ const description =
       }
 
       .contact-email:hover {
-        color: var(--color-accent);
-        border-bottom-color: var(--color-accent);
-      }
-
-      .copyright-link {
-        color: inherit;
-        text-decoration: none;
-        border-bottom: 1px solid var(--color-border);
-      }
-
-      .copyright-link:hover {
         color: var(--color-accent);
         border-bottom-color: var(--color-accent);
       }
