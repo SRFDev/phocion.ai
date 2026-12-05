@@ -18,7 +18,7 @@ A **minimal credibility page**, not a product/funnel site. It needs to exist and
 - **Latency: no specific number, policy change 2026-08-16.** Use qualitative language only -- "low-latency". Do not state any ms figure (not 42ms, not 34.6ms, not any other value) -- the 42ms figure came from an unexplained, never-root-caused regression, too shaky for a public precise claim. Once there's a stable, reproducible number, the claim becomes a "sub-NNms" ceiling, not a precise decimal. This is public-copy-only; internal engineering tracking still uses the real measured number for its own purposes.
 - **Token savings (30-50%) is unmeasured.** Do not state it as a number. Use design-intent language only ("designed to reduce token overhead via semantic caching").
 - **"SOC2/HIPAA-oriented," never "SOC2/HIPAA compliant" or "certified."** Phocion is not certified.
-- **No fabricated customer logos, testimonials, or traction claims.** Honest status: "in active development, running technical pilots."
+- **No fabricated customer logos, testimonials, or traction claims.** Honest status: "in active development, entering the technical pilot phase." No pilots are running yet (as of 2026-12-04) -- never say or imply pilots are underway, or that anyone is a pilot customer, until that is true.
 - **High-level mechanism only.** Model-agnostic drop-in proxy, real-time PII/PHI masking, semantic injection screening, self-hosted/VPC. Do NOT publish the specific component breakdown (regex vs. DeBERTa split, per-stage latency) or detailed architecture -- competitive exposure.
 - **No embedding or linking personalized 1:1 sales-demo videos anywhere on this site** -- those are individual artifacts made for a specific prospect, wrong register for public marketing.
 
